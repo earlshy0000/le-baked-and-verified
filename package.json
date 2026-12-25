@@ -12,6 +12,10 @@
   "bugs": {
     "url": "https://github.com/earlshy0000/le-baked-and-verified/issues"
   },
+  "funding": {
+    "type": "individual",
+    "url": "https://www.buymeacoffee.com/earlyshy"
+  },
   "author": "Earl",
   "bin": {
     "bake-verify": "dist/cli/index.js"
