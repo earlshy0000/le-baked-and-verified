@@ -188,6 +188,12 @@ pnpm eval --task risk.rationale             # model evals; results in docs/model
 vhs docs/demo.tape                          # re-records docs/demo.gif (needs vhs)
 ```
 
+## Support
+
+If Baked & Verified saves you time, you can buy me a coffee:
+
+<a href="https://www.buymeacoffee.com/earlyshy"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=%E2%98%95&slug=earlyshy&button_colour=5F7FFF&font_colour=ffffff&font_family=Lato&outline_colour=000000&coffee_colour=FFDD00" alt="Buy me a coffee" /></a>
+
 ## License
 
 [MIT](https://github.com/earlshy0000/le-baked-and-verified/blob/main/LICENSE)
