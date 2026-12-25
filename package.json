@@ -1,6 +1,6 @@
 {
   "name": "bake-verify",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "description": "Baked & Verified: where flaky tests get sorted and quality gets baked in. Risk tiers, flakiness, test selection, reports and a local dashboard for Playwright suites.",
   "type": "module",
   "license": "MIT",

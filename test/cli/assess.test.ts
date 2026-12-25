@@ -1,5 +1,9 @@
+import { mkdir, mkdtemp, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { renderTable, sortAssessments } from '../../src/cli/assess.js';
+import { writeTemplates } from '../../src/adapters/config-file.js';
+import { assessProject, NO_FEATURES, renderTable, sortAssessments } from '../../src/cli/assess.js';
 import { CADENCE } from '../../src/core/risk/tiers.js';
 import type { RiskAssessment, Tier } from '../../src/core/risk/types.js';
 
@@ -85,5 +89,25 @@ describe('renderTable', () => {
 
   it('has no trailing spaces', () => {
     for (const line of lines) expect(line).toBe(line.trimEnd());
+  });
+});
+
+describe('no features yet (plug and play, Earl 2026-12-25)', () => {
+  it('right after init: nothing to assess, no warnings, even without a tests folder', async () => {
+    const dir = await mkdtemp(join(tmpdir(), 'bake-verify-'));
+    try {
+      await mkdir(join(dir, '.git'));
+      await writeTemplates(dir, { force: false });
+      const r = await assessProject(join(dir, 'bake-verify.config.yaml'));
+      expect(r.assessments).toEqual([]);
+      expect(r.warnings).toEqual([]);
+    } finally {
+      await rm(dir, { recursive: true, force: true });
+    }
+  });
+
+  it('says how to get tiers instead of printing an empty table', () => {
+    expect(renderTable([])).toBe(NO_FEATURES);
+    expect(NO_FEATURES).toMatch(/features\.yaml/);
   });
 });
