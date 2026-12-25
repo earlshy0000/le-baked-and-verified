@@ -1,0 +1,35 @@
+{
+  "uuid": "run1",
+  "name": "finds a product",
+  "historyId": "h1",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "parameters": [
+    {
+      "name": "Project",
+      "value": "desktop"
+    }
+  ],
+  "labels": [
+    {
+      "name": "titlePath",
+      "value": " > desktop > search.spec.ts"
+    },
+    {
+      "name": "parentSuite",
+      "value": "desktop"
+    },
+    {
+      "name": "suite",
+      "value": "search.spec.ts"
+    }
+  ],
+  "start": 1767225600000,
+  "fullName": "search.spec.ts › finds a product",
+  "stop": 1767225600010,
+  "titlePath": [
+    "demo",
+    "search.spec.ts"
+  ]
+}

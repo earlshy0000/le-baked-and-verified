@@ -1,0 +1,100 @@
+{
+  "uuid": "7995077f-74c2-486c-93a7-d8499091be56",
+  "name": "finds a product",
+  "historyId": "fb41ef359f544c1b91a2dcef598097ef:5c9eed3ea35d572e9ad5a1e728bc9678",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1797841452988,
+      "uuid": "b9b48c39-60e8-4e6c-ba6c-2760b95027b8",
+      "stop": 1797841452990
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1797841452991,
+      "name": "Expect \"toContain\"",
+      "uuid": "f93aab07-a16a-40ba-94cc-e410ce5b84fe",
+      "stop": 1797841452991
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1797841452991,
+      "uuid": "c0fc9b3b-585b-49eb-aa6e-df2ba30f31b0",
+      "stop": 1797841452992
+    }
+  ],
+  "attachments": [],
+  "parameters": [
+    {
+      "name": "Project",
+      "value": "desktop"
+    }
+  ],
+  "labels": [
+    {
+      "name": "language",
+      "value": "javascript"
+    },
+    {
+      "name": "framework",
+      "value": "playwright"
+    },
+    {
+      "name": "package",
+      "value": "demo.search.spec.ts"
+    },
+    {
+      "name": "_fallbackTestCaseId",
+      "value": "98e6f84b7cf7152d9f6bb1fa40c151a4"
+    },
+    {
+      "name": "titlePath",
+      "value": " > desktop > search.spec.ts"
+    },
+    {
+      "name": "host",
+      "value": "demo-host"
+    },
+    {
+      "name": "thread",
+      "value": "demo-thread"
+    },
+    {
+      "name": "parentSuite",
+      "value": "desktop"
+    },
+    {
+      "name": "suite",
+      "value": "search.spec.ts"
+    }
+  ],
+  "links": [],
+  "start": 1797841452981,
+  "testCaseId": "fb41ef359f544c1b91a2dcef598097ef",
+  "fullName": "search.spec.ts › finds a product",
+  "titlePath": [
+    "demo",
+    "search.spec.ts"
+  ],
+  "stop": 1797841452983
+}

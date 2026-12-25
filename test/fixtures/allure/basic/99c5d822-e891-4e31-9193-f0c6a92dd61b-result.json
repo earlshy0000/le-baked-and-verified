@@ -1,0 +1,122 @@
+{
+  "uuid": "99c5d822-e891-4e31-9193-f0c6a92dd61b",
+  "name": "rejects an empty query",
+  "historyId": "c3c608e06f9516b8635b95edbce44ee7:822d1ac4b18ce7841260659a5b9630fb",
+  "status": "passed",
+  "statusDetails": {
+    "message": "Error: expect(received).not.toBe(expected) // Object.is equality\n\nExpected: not \"\"",
+    "trace": "  13 | test('rejects an empty query', () => {\n  14 |   test.fail(true, 'known bug DEMO-2');\n> 15 |   expect('').not.toBe('');\n     |                  ^\n  16 | });\n  17 |\n\nError: expect(received).not.toBe(expected) // Object.is equality\n\nExpected: not \"\"\n    at /work/demo/tests/search.spec.ts:15:18"
+  },
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1797841455122,
+      "uuid": "a151d8cf-6ec5-40b6-8817-2c813c54f4c6",
+      "stop": 1797841455122
+    },
+    {
+      "status": "failed",
+      "statusDetails": {
+        "message": "Error: expect(received).not.toBe(expected) // Object.is equality\n\nExpected: not \"\"",
+        "trace": "  13 | test('rejects an empty query', () => {\n  14 |   test.fail(true, 'known bug DEMO-2');\n> 15 |   expect('').not.toBe('');\n     |                  ^\n  16 | });\n  17 |\n\nError: expect(received).not.toBe(expected) // Object.is equality\n\nExpected: not \"\"\n    at /work/demo/tests/search.spec.ts:15:18"
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1797841455122,
+      "name": "Expect \"not toBe\"",
+      "uuid": "dc807e7d-29b8-4554-b2f7-6742ae8330ab",
+      "stop": 1797841455123
+    },
+    {
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [
+        {
+          "name": "error-context",
+          "source": "1ad7c896-44f1-45d1-bbe0-bd5a88614719-attachment.md",
+          "type": "text/markdown"
+        }
+      ],
+      "parameters": [],
+      "start": 1797841455132,
+      "name": "error-context",
+      "stop": 1797841455132
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1797841455123,
+      "uuid": "2568e730-0bff-4c14-856a-f79353d02263",
+      "stop": 1797841455124
+    }
+  ],
+  "attachments": [],
+  "parameters": [
+    {
+      "name": "Project",
+      "value": "mobile"
+    }
+  ],
+  "labels": [
+    {
+      "name": "language",
+      "value": "javascript"
+    },
+    {
+      "name": "framework",
+      "value": "playwright"
+    },
+    {
+      "name": "package",
+      "value": "demo.search.spec.ts"
+    },
+    {
+      "name": "_fallbackTestCaseId",
+      "value": "549ddab494dd32369d31765827b01ebe"
+    },
+    {
+      "name": "titlePath",
+      "value": " > mobile > search.spec.ts"
+    },
+    {
+      "name": "host",
+      "value": "demo-host"
+    },
+    {
+      "name": "thread",
+      "value": "demo-thread"
+    },
+    {
+      "name": "parentSuite",
+      "value": "mobile"
+    },
+    {
+      "name": "suite",
+      "value": "search.spec.ts"
+    }
+  ],
+  "links": [],
+  "start": 1797841455122,
+  "testCaseId": "c3c608e06f9516b8635b95edbce44ee7",
+  "fullName": "search.spec.ts › rejects an empty query",
+  "titlePath": [
+    "demo",
+    "search.spec.ts"
+  ],
+  "stop": 1797841455122
+}

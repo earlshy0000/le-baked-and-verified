@@ -1,0 +1,118 @@
+{
+  "uuid": "a7f9fb63-228b-493a-b483-24a597acbabd",
+  "name": "confirms within the timeout",
+  "historyId": "71558812b225514c7098b655528a950c:822d1ac4b18ce7841260659a5b9630fb",
+  "status": "broken",
+  "statusDetails": {
+    "message": "Test timeout of 200ms exceeded.",
+    "trace": "Test timeout of 200ms exceeded."
+  },
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1797841454701,
+      "uuid": "3468a63f-0b82-48c8-933f-7a3f2de2466d",
+      "stop": 1797841454702
+    },
+    {
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [
+        {
+          "name": "error-context",
+          "source": "388fe609-3b9e-4085-bd6d-b91f7fe37983-attachment.md",
+          "type": "text/markdown"
+        }
+      ],
+      "parameters": [],
+      "start": 1797841454914,
+      "name": "error-context",
+      "stop": 1797841454914
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1797841454906,
+      "uuid": "35a027b1-3210-49de-82ad-d6838b62bb06",
+      "stop": 1797841454912
+    }
+  ],
+  "attachments": [],
+  "parameters": [
+    {
+      "name": "Project",
+      "value": "mobile"
+    },
+    {
+      "name": "Retry",
+      "value": "2",
+      "excluded": true
+    }
+  ],
+  "labels": [
+    {
+      "name": "language",
+      "value": "javascript"
+    },
+    {
+      "name": "framework",
+      "value": "playwright"
+    },
+    {
+      "name": "package",
+      "value": "demo.checkout.pay.spec.ts"
+    },
+    {
+      "name": "_fallbackTestCaseId",
+      "value": "94e1c04e16e2ffa2b5dfcc1934d26b6d"
+    },
+    {
+      "name": "titlePath",
+      "value": " > mobile > checkout/pay.spec.ts > checkout"
+    },
+    {
+      "name": "host",
+      "value": "demo-host"
+    },
+    {
+      "name": "thread",
+      "value": "demo-thread"
+    },
+    {
+      "name": "parentSuite",
+      "value": "mobile"
+    },
+    {
+      "name": "suite",
+      "value": "checkout/pay.spec.ts"
+    },
+    {
+      "name": "subSuite",
+      "value": "checkout"
+    }
+  ],
+  "links": [],
+  "start": 1797841454692,
+  "testCaseId": "71558812b225514c7098b655528a950c",
+  "fullName": "checkout/pay.spec.ts › checkout › confirms within the timeout",
+  "titlePath": [
+    "demo",
+    "checkout",
+    "pay.spec.ts",
+    "checkout"
+  ],
+  "stop": 1797841454895
+}

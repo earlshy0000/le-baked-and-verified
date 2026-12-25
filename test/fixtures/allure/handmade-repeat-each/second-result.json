@@ -1,0 +1,27 @@
+{
+  "uuid": "second",
+  "name": "finds a product",
+  "historyId": "h1",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "parameters": [
+    {
+      "name": "Project",
+      "value": "desktop"
+    }
+  ],
+  "labels": [
+    {
+      "name": "titlePath",
+      "value": " > desktop > search.spec.ts"
+    }
+  ],
+  "start": 1767225605000,
+  "stop": 1767225605010,
+  "fullName": "search.spec.ts › finds a product",
+  "titlePath": [
+    "demo",
+    "search.spec.ts"
+  ]
+}

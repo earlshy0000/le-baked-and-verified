@@ -1,0 +1,35 @@
+{
+  "uuid": "g",
+  "name": "historyId shared",
+  "historyId": "hB",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "parameters": [
+    {
+      "name": "Project",
+      "value": "desktop"
+    }
+  ],
+  "labels": [
+    {
+      "name": "titlePath",
+      "value": " > desktop > search.spec.ts"
+    },
+    {
+      "name": "parentSuite",
+      "value": "desktop"
+    },
+    {
+      "name": "suite",
+      "value": "search.spec.ts"
+    }
+  ],
+  "start": 1767225604000,
+  "fullName": "search.spec.ts › historyId shared",
+  "stop": 1767225604005,
+  "titlePath": [
+    "demo",
+    "search.spec.ts"
+  ]
+}

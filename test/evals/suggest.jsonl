@@ -1,0 +1,10 @@
+{"facts": {"id": "checkout", "name": "Checkout & payment", "description": "Card and wallet payment for orders; creates the order record.", "paths": ["/cart", "/checkout"]}}
+{"facts": {"id": "refunds", "name": "Refunds", "description": "Support staff refund part or all of an order to the original card.", "paths": ["/admin/refunds"]}}
+{"facts": {"id": "login", "name": "Login & session", "description": "Email and password sign-in, remember-me cookie, logout.", "paths": ["/login", "/logout"]}}
+{"facts": {"id": "search", "name": "Product search", "description": "Full-text search over the catalog with filters for price and brand.", "paths": ["/search"]}}
+{"facts": {"id": "admin", "name": "Admin user management", "description": "Admins create, disable and change roles of staff accounts.", "paths": ["/admin/users"]}}
+{"facts": {"id": "wishlist", "name": "Wishlist", "description": null, "paths": ["/account/wishlist"]}}
+{"facts": {"id": "kyc", "name": "Identity check", "description": "Customers upload an ID document before their first payout; stored for audits.", "paths": ["/account/verify"]}}
+{"facts": {"id": "newsletter", "name": "Newsletter sign-up", "description": "Footer form that adds an email address to the marketing list.", "paths": []}}
+{"facts": {"id": "invoices", "name": "Invoices", "description": "Generates PDF tax invoices for business customers each month.", "paths": ["/account/invoices"]}}
+{"facts": {"id": "themes", "name": "Theme picker", "description": "Lets a user switch between light and dark mode.", "paths": ["/settings/theme"]}}

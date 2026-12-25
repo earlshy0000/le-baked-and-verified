@@ -1,0 +1,40 @@
+{
+  "uuid": "arrow-describe",
+  "name": "z",
+  "historyId": "h-arrow-describe",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "parameters": [
+    {
+      "name": "Project",
+      "value": "desktop"
+    }
+  ],
+  "labels": [
+    {
+      "name": "titlePath",
+      "value": " > desktop > odd.spec.ts > x › y"
+    },
+    {
+      "name": "parentSuite",
+      "value": "desktop"
+    },
+    {
+      "name": "suite",
+      "value": "odd.spec.ts"
+    },
+    {
+      "name": "subSuite",
+      "value": "x › y"
+    }
+  ],
+  "start": 1767225600000,
+  "stop": 1767225600001,
+  "fullName": "odd.spec.ts › x › y › z",
+  "titlePath": [
+    "demo",
+    "odd.spec.ts",
+    "x › y"
+  ]
+}

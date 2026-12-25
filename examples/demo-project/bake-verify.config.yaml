@@ -1,0 +1,57 @@
+# Synthetic demo for `pnpm demo` (scripts/demo-repo.ts builds a git history around it).
+project:
+  name: demo-shop
+  repoPath: .
+  testDir: tests
+  pageObjectDir: tests/pages
+
+db: ./.bake-verify/demo-shop.sqlite
+
+risk:
+  impactWeights:
+    revenue: 0.30
+    usersAffected: 0.25
+    dataIntegrity: 0.20
+    regulatory: 0.15
+    reputation: 0.10
+  likelihoodWeights:
+    churn: 0.35
+    defectHistory: 0.30
+    complexity: 0.20
+    coverageGap: 0.15
+  churnWindowDays: 90
+  tierThresholds: { p0: 16, p1: 10, p2: 5 }
+  floorP1IfImpact: 5
+
+features:
+  file: ./features.yaml
+
+flaky:
+  windowDays: 30
+  minRuns: 5
+  investigateRate: 0.02
+  quarantineRate: 0.10
+
+select:
+  alwaysInclude: [P0]
+  mappings:
+    - glob: 'src/checkout/**'
+      features: [checkout]
+    - glob: 'src/auth/**'
+      features: [login]
+    - glob: 'src/search/**'
+      features: [search]
+    # admin has no mapping on purpose: it shows the "churn unknown" warning.
+  fallbackOnUnknown: P1
+
+llm:
+  enabled: false
+  provider: ollama
+  host: http://127.0.0.1:11434
+  model: qwen3.5:9b-q8_0
+  temperature: 0
+  numCtx: 8192
+  timeoutMs: 60000
+  keepAlive: 10m
+  maxConcurrency: 1
+  cache: true

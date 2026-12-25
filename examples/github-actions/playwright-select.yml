@@ -1,0 +1,89 @@
+# Example workflow: run only the Playwright specs a pull request needs (bake-verify select),
+# and the whole suite on main and every night. Copy it to .github/workflows/ in the test project.
+# bake-verify must be a devDependency of that project (see README.md next to this file).
+name: e2e
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 18 * * *' # nightly, 02:00 in UTC+8
+
+jobs:
+  selected:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # select diffs against the merge base; a shallow clone runs everything
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps
+
+      - name: Select specs
+        id: select
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          set +e
+          npx bake-verify select --base "origin/${BASE_REF}" > specs.txt 2> select.log
+          status=$?
+          set -e
+          cat select.log >&2
+          if [ "$status" -ne 0 ]; then
+            # Fail safe: a broken config must not leave the PR untested.
+            echo "::warning title=bake-verify select failed::$(tail -n 1 select.log) (running the whole suite)"
+            : > specs.txt
+          fi
+          {
+            echo '### bake-verify select'
+            echo
+            if [ -s specs.txt ]; then sed 's/^/- /' specs.txt; else echo 'Whole suite.'; fi
+            echo
+            echo '<details><summary>Why (JSON)</summary>'
+            echo
+            echo '```json'
+            npx bake-verify select --base "origin/${BASE_REF}" --format json 2>/dev/null || echo '{}'
+            echo '```'
+            echo '</details>'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Run Playwright
+        id: test
+        run: |
+          # No spec listed (everything selected, or select failed): Playwright runs the whole suite.
+          specs=()
+          while IFS= read -r spec; do specs+=("$spec"); done < specs.txt # bash 3 too (macOS runners)
+          npx playwright test "${specs[@]}"
+          # Tag-based instead: npx playwright test --grep "$(npx bake-verify select --base "origin/$BASE_REF" --format grep)"
+
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: playwright-report
+          path: playwright-report/
+          retention-days: 14
+
+  full:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps
+      - run: npx playwright test
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: playwright-report
+          path: playwright-report/
+          retention-days: 14

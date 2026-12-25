@@ -1,0 +1,34 @@
+{
+  "uuid": "d",
+  "name": "status unknown",
+  "historyId": "hB",
+  "status": "unknown",
+  "statusDetails": {},
+  "stage": "finished",
+  "parameters": [
+    {
+      "name": "Project",
+      "value": "desktop"
+    }
+  ],
+  "labels": [
+    {
+      "name": "titlePath",
+      "value": " > desktop > search.spec.ts"
+    },
+    {
+      "name": "parentSuite",
+      "value": "desktop"
+    },
+    {
+      "name": "suite",
+      "value": "search.spec.ts"
+    }
+  ],
+  "start": 1767225601000,
+  "fullName": "search.spec.ts › status unknown",
+  "titlePath": [
+    "demo",
+    "search.spec.ts"
+  ]
+}

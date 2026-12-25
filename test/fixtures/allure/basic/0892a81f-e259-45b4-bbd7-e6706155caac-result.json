@@ -1,0 +1,90 @@
+{
+  "uuid": "0892a81f-e259-45b4-bbd7-e6706155caac",
+  "name": "filters by price",
+  "historyId": "d9b5567366a4190455fa4e4d1868feb3:5c9eed3ea35d572e9ad5a1e728bc9678",
+  "status": "skipped",
+  "statusDetails": {
+    "message": "not built yet"
+  },
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1797841452995,
+      "uuid": "05d0c0bb-75ba-4c05-94de-03baf8901105",
+      "stop": 1797841452995
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1797841452995,
+      "uuid": "e023168d-945b-4862-99fc-72477613683c",
+      "stop": 1797841452995
+    }
+  ],
+  "attachments": [],
+  "parameters": [
+    {
+      "name": "Project",
+      "value": "desktop"
+    }
+  ],
+  "labels": [
+    {
+      "name": "language",
+      "value": "javascript"
+    },
+    {
+      "name": "framework",
+      "value": "playwright"
+    },
+    {
+      "name": "package",
+      "value": "demo.search.spec.ts"
+    },
+    {
+      "name": "_fallbackTestCaseId",
+      "value": "efb660e21df0445a45441660a63e01c7"
+    },
+    {
+      "name": "titlePath",
+      "value": " > desktop > search.spec.ts"
+    },
+    {
+      "name": "host",
+      "value": "demo-host"
+    },
+    {
+      "name": "thread",
+      "value": "demo-thread"
+    },
+    {
+      "name": "parentSuite",
+      "value": "desktop"
+    },
+    {
+      "name": "suite",
+      "value": "search.spec.ts"
+    }
+  ],
+  "links": [],
+  "start": 1797841452992,
+  "testCaseId": "d9b5567366a4190455fa4e4d1868feb3",
+  "fullName": "search.spec.ts › filters by price",
+  "titlePath": [
+    "demo",
+    "search.spec.ts"
+  ],
+  "stop": 1797841452992
+}

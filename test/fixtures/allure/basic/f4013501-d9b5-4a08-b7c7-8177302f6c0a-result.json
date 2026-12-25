@@ -1,0 +1,134 @@
+{
+  "uuid": "f4013501-d9b5-4a08-b7c7-8177302f6c0a",
+  "name": "rejects an expired card",
+  "historyId": "59a176f12676552da727b1c952c3b800:5c9eed3ea35d572e9ad5a1e728bc9678",
+  "status": "failed",
+  "statusDetails": {
+    "message": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"accepted\"\nReceived: \"expired\"",
+    "trace": "   8 |\n   9 |     test('rejects an expired card', () => {\n> 10 |       expect('expired').toBe('accepted');\n     |                         ^\n  11 |     });\n  12 |   });\n  13 |\n\nError: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"accepted\"\nReceived: \"expired\"\n    at /work/demo/tests/checkout/pay.spec.ts:10:25"
+  },
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1797841451408,
+      "uuid": "a54b4c40-37d2-4ecd-abb4-15b67cdc0773",
+      "stop": 1797841451409
+    },
+    {
+      "status": "failed",
+      "statusDetails": {
+        "message": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"accepted\"\nReceived: \"expired\"",
+        "trace": "   8 |\n   9 |     test('rejects an expired card', () => {\n> 10 |       expect('expired').toBe('accepted');\n     |                         ^\n  11 |     });\n  12 |   });\n  13 |\n\nError: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"accepted\"\nReceived: \"expired\"\n    at /work/demo/tests/checkout/pay.spec.ts:10:25"
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1797841451410,
+      "name": "Expect \"toBe\"",
+      "uuid": "02285937-6a64-4bdd-84e1-268243d8396e",
+      "stop": 1797841451412
+    },
+    {
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [
+        {
+          "name": "error-context",
+          "source": "132ad667-3219-4155-8307-fbf303f9fae7-attachment.md",
+          "type": "text/markdown"
+        }
+      ],
+      "parameters": [],
+      "start": 1797841451416,
+      "name": "error-context",
+      "stop": 1797841451416
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1797841451412,
+      "uuid": "a28214ca-7795-4b5d-8d5e-a14b831add85",
+      "stop": 1797841451415
+    }
+  ],
+  "attachments": [],
+  "parameters": [
+    {
+      "name": "Project",
+      "value": "desktop"
+    },
+    {
+      "name": "Retry",
+      "value": "2",
+      "excluded": true
+    }
+  ],
+  "labels": [
+    {
+      "name": "language",
+      "value": "javascript"
+    },
+    {
+      "name": "framework",
+      "value": "playwright"
+    },
+    {
+      "name": "package",
+      "value": "demo.checkout.pay.spec.ts"
+    },
+    {
+      "name": "_fallbackTestCaseId",
+      "value": "7504c7373cbb28756a8fd167a3c48cc0"
+    },
+    {
+      "name": "titlePath",
+      "value": " > desktop > checkout/pay.spec.ts > checkout > card"
+    },
+    {
+      "name": "host",
+      "value": "demo-host"
+    },
+    {
+      "name": "thread",
+      "value": "demo-thread"
+    },
+    {
+      "name": "parentSuite",
+      "value": "desktop"
+    },
+    {
+      "name": "suite",
+      "value": "checkout/pay.spec.ts"
+    },
+    {
+      "name": "subSuite",
+      "value": "checkout > card"
+    }
+  ],
+  "links": [],
+  "start": 1797841451399,
+  "testCaseId": "59a176f12676552da727b1c952c3b800",
+  "fullName": "checkout/pay.spec.ts › checkout › card › rejects an expired card",
+  "titlePath": [
+    "demo",
+    "checkout",
+    "pay.spec.ts",
+    "checkout",
+    "card"
+  ],
+  "stop": 1797841451402
+}

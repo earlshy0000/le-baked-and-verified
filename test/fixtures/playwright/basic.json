@@ -1,0 +1,1381 @@
+{
+  "config": {
+    "argv": [
+      "node",
+      "playwright",
+      "test"
+    ],
+    "configFile": "/work/demo/playwright.config.ts",
+    "rootDir": "/work/demo/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "gitCommit": {
+        "shortHash": "62ea474",
+        "hash": "62ea47447b312c6bd5fe44c84a54617f79fa7321",
+        "subject": "demo",
+        "body": "demo\n",
+        "author": {
+          "name": "Demo",
+          "email": "demo@example.com",
+          "time": 1767225600000
+        },
+        "committer": {
+          "name": "Demo",
+          "email": "demo@example.com",
+          "time": 1767225600000
+        },
+        "branch": "main"
+      },
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/work/demo/test-results",
+        "repeatEach": 1,
+        "retries": 2,
+        "metadata": {
+          "gitCommit": {
+            "shortHash": "62ea474",
+            "hash": "62ea47447b312c6bd5fe44c84a54617f79fa7321",
+            "subject": "demo",
+            "body": "demo\n",
+            "author": {
+              "name": "Demo",
+              "email": "demo@example.com",
+              "time": 1767225600000
+            },
+            "committer": {
+              "name": "Demo",
+              "email": "demo@example.com",
+              "time": 1767225600000
+            },
+            "branch": "main"
+          },
+          "actualWorkers": 1
+        },
+        "id": "desktop",
+        "name": "desktop",
+        "testDir": "/work/demo/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/work/demo/test-results",
+        "repeatEach": 1,
+        "retries": 2,
+        "metadata": {
+          "gitCommit": {
+            "shortHash": "62ea474",
+            "hash": "62ea47447b312c6bd5fe44c84a54617f79fa7321",
+            "subject": "demo",
+            "body": "demo\n",
+            "author": {
+              "name": "Demo",
+              "email": "demo@example.com",
+              "time": 1767225600000
+            },
+            "committer": {
+              "name": "Demo",
+              "email": "demo@example.com",
+              "time": 1767225600000
+            },
+            "branch": "main"
+          },
+          "actualWorkers": 1
+        },
+        "id": "mobile",
+        "name": "mobile",
+        "testDir": "/work/demo/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/work/demo/test-results",
+        "repeatEach": 1,
+        "retries": 2,
+        "metadata": {
+          "gitCommit": {
+            "shortHash": "62ea474",
+            "hash": "62ea47447b312c6bd5fe44c84a54617f79fa7321",
+            "subject": "demo",
+            "body": "demo\n",
+            "author": {
+              "name": "Demo",
+              "email": "demo@example.com",
+              "time": 1767225600000
+            },
+            "committer": {
+              "name": "Demo",
+              "email": "demo@example.com",
+              "time": 1767225600000
+            },
+            "branch": "main"
+          },
+          "actualWorkers": 1
+        },
+        "name": "desktop",
+        "testDir": "/work/demo/tests",
+        "snapshotDir": "/work/demo/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {},
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "desktop"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/work/demo/test-results",
+        "repeatEach": 1,
+        "retries": 2,
+        "metadata": {
+          "gitCommit": {
+            "shortHash": "62ea474",
+            "hash": "62ea47447b312c6bd5fe44c84a54617f79fa7321",
+            "subject": "demo",
+            "body": "demo\n",
+            "author": {
+              "name": "Demo",
+              "email": "demo@example.com",
+              "time": 1767225600000
+            },
+            "committer": {
+              "name": "Demo",
+              "email": "demo@example.com",
+              "time": 1767225600000
+            },
+            "branch": "main"
+          },
+          "actualWorkers": 1
+        },
+        "name": "mobile",
+        "testDir": "/work/demo/tests",
+        "snapshotDir": "/work/demo/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {},
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "mobile"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json",
+        {
+          "outputFile": "results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "checkout/pay.spec.ts",
+      "file": "checkout/pay.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "checkout",
+          "file": "checkout/pay.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "applies a voucher on retry",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 2,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m\n    at /work/demo/tests/checkout/pay.spec.ts:15:28",
+                        "location": {
+                          "file": "/work/demo/tests/checkout/pay.spec.ts",
+                          "column": 28,
+                          "line": 15
+                        },
+                        "snippet": " \u001b[90m 13 |\u001b[39m\n \u001b[90m 14 |\u001b[39m   test(\u001b[32m'applies a voucher on retry'\u001b[39m\u001b[33m,\u001b[39m ({}\u001b[33m,\u001b[39m testInfo) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m     expect(testInfo\u001b[33m.\u001b[39mretry)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m\n \u001b[90m 18 |\u001b[39m   test(\u001b[32m'confirms within the timeout'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/work/demo/tests/checkout/pay.spec.ts",
+                            "column": 28,
+                            "line": 15
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m\n\n  13 |\n  14 |   test('applies a voucher on retry', ({}, testInfo) => {\n> 15 |     expect(testInfo.retry).toBeGreaterThan(0);\n     |                            ^\n  16 |   });\n  17 |\n  18 |   test('confirms within the timeout', async () => {\n    at /work/demo/tests/checkout/pay.spec.ts:15:28"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-21T07:58:43.618Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/work/demo/test-results/checkout-pay-checkout-applies-a-voucher-on-retry-desktop/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/work/demo/tests/checkout/pay.spec.ts",
+                        "column": 28,
+                        "line": 15
+                      }
+                    },
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-12-21T07:58:43.779Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "flaky"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile",
+                  "projectName": "mobile",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 2,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m\n    at /work/demo/tests/checkout/pay.spec.ts:15:28",
+                        "location": {
+                          "file": "/work/demo/tests/checkout/pay.spec.ts",
+                          "column": 28,
+                          "line": 15
+                        },
+                        "snippet": " \u001b[90m 13 |\u001b[39m\n \u001b[90m 14 |\u001b[39m   test(\u001b[32m'applies a voucher on retry'\u001b[39m\u001b[33m,\u001b[39m ({}\u001b[33m,\u001b[39m testInfo) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m     expect(testInfo\u001b[33m.\u001b[39mretry)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m\n \u001b[90m 18 |\u001b[39m   test(\u001b[32m'confirms within the timeout'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/work/demo/tests/checkout/pay.spec.ts",
+                            "column": 28,
+                            "line": 15
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m\n\n  13 |\n  14 |   test('applies a voucher on retry', ({}, testInfo) => {\n> 15 |     expect(testInfo.retry).toBeGreaterThan(0);\n     |                            ^\n  16 |   });\n  17 |\n  18 |   test('confirms within the timeout', async () => {\n    at /work/demo/tests/checkout/pay.spec.ts:15:28"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-21T07:58:45.611Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/work/demo/test-results/checkout-pay-checkout-applies-a-voucher-on-retry-mobile/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/work/demo/tests/checkout/pay.spec.ts",
+                        "column": 28,
+                        "line": 15
+                      }
+                    },
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-12-21T07:58:45.773Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "flaky"
+                }
+              ],
+              "id": "0597ad5e9ee2ac18a43b-f330b787ec5653b27b50",
+              "file": "checkout/pay.spec.ts",
+              "line": 14,
+              "column": 3
+            },
+            {
+              "title": "confirms within the timeout",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 200,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "desktop",
+                  "projectName": "desktop",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 202,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 200ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 200ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 200ms exceeded.\u001b[39m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-21T07:58:43.791Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/work/demo/test-results/checkout-pay-checkout-confirms-within-the-timeout-desktop/error-context.md"
+                        }
+                      ]
+                    },
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 203,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 200ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 200ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 200ms exceeded.\u001b[39m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-12-21T07:58:44.168Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/work/demo/test-results/checkout-pay-checkout-confirms-within-the-timeout-desktop-retry1/error-context.md"
+                        }
+                      ]
+                    },
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 202,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 200ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 200ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 200ms exceeded.\u001b[39m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 2,
+                      "startTime": "2026-12-21T07:58:44.558Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/work/demo/test-results/checkout-pay-checkout-confirms-within-the-timeout-desktop-retry2/error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                },
+                {
+                  "timeout": 200,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile",
+                  "projectName": "mobile",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 203,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 200ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 200ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 200ms exceeded.\u001b[39m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-21T07:58:45.785Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/work/demo/test-results/checkout-pay-checkout-confirms-within-the-timeout-mobile/error-context.md"
+                        }
+                      ]
+                    },
+                    {
+                      "workerIndex": 13,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 203,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 200ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 200ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 200ms exceeded.\u001b[39m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-12-21T07:58:46.182Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/work/demo/test-results/checkout-pay-checkout-confirms-within-the-timeout-mobile-retry1/error-context.md"
+                        }
+                      ]
+                    },
+                    {
+                      "workerIndex": 14,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 203,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 200ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 200ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 200ms exceeded.\u001b[39m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 2,
+                      "startTime": "2026-12-21T07:58:46.572Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/work/demo/test-results/checkout-pay-checkout-confirms-within-the-timeout-mobile-retry2/error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "0597ad5e9ee2ac18a43b-148ef2954fa5b58322d7",
+              "file": "checkout/pay.spec.ts",
+              "line": 18,
+              "column": 3
+            }
+          ],
+          "suites": [
+            {
+              "title": "card",
+              "file": "checkout/pay.spec.ts",
+              "line": 4,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "pays with a valid card",
+                  "ok": true,
+                  "tags": [
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [
+                        {
+                          "type": "issue",
+                          "description": "DEMO-1",
+                          "location": {
+                            "file": "/work/demo/tests/checkout/pay.spec.ts",
+                            "line": 5,
+                            "column": 5
+                          }
+                        }
+                      ],
+                      "expectedStatus": "passed",
+                      "projectId": "desktop",
+                      "projectName": "desktop",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 1,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-21T07:58:43.131Z",
+                          "annotations": [
+                            {
+                              "type": "issue",
+                              "description": "DEMO-1",
+                              "location": {
+                                "file": "/work/demo/tests/checkout/pay.spec.ts",
+                                "line": 5,
+                                "column": 5
+                              }
+                            }
+                          ],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    },
+                    {
+                      "timeout": 30000,
+                      "annotations": [
+                        {
+                          "type": "issue",
+                          "description": "DEMO-1",
+                          "location": {
+                            "file": "/work/demo/tests/checkout/pay.spec.ts",
+                            "line": 5,
+                            "column": 5
+                          }
+                        }
+                      ],
+                      "expectedStatus": "passed",
+                      "projectId": "mobile",
+                      "projectName": "mobile",
+                      "results": [
+                        {
+                          "workerIndex": 8,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-21T07:58:45.109Z",
+                          "annotations": [
+                            {
+                              "type": "issue",
+                              "description": "DEMO-1",
+                              "location": {
+                                "file": "/work/demo/tests/checkout/pay.spec.ts",
+                                "line": 5,
+                                "column": 5
+                              }
+                            }
+                          ],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "0597ad5e9ee2ac18a43b-db114e3b6158d55942ab",
+                  "file": "checkout/pay.spec.ts",
+                  "line": 5,
+                  "column": 5
+                },
+                {
+                  "title": "rejects an expired card",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "desktop",
+                      "projectName": "desktop",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 1,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7maccept\u001b[27med\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mexpir\u001b[27med\"\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7maccept\u001b[27med\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mexpir\u001b[27med\"\u001b[39m\n    at /work/demo/tests/checkout/pay.spec.ts:10:25",
+                            "location": {
+                              "file": "/work/demo/tests/checkout/pay.spec.ts",
+                              "column": 25,
+                              "line": 10
+                            },
+                            "snippet": " \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     test(\u001b[32m'rejects an expired card'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 10 |\u001b[39m       expect(\u001b[32m'expired'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'accepted'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 11 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 13 |\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/work/demo/tests/checkout/pay.spec.ts",
+                                "column": 25,
+                                "line": 10
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7maccept\u001b[27med\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mexpir\u001b[27med\"\u001b[39m\n\n   8 |\n   9 |     test('rejects an expired card', () => {\n> 10 |       expect('expired').toBe('accepted');\n     |                         ^\n  11 |     });\n  12 |   });\n  13 |\n    at /work/demo/tests/checkout/pay.spec.ts:10:25"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-21T07:58:43.142Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/work/demo/test-results/checkout-pay-checkout-card-rejects-an-expired-card-desktop/error-context.md"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/work/demo/tests/checkout/pay.spec.ts",
+                            "column": 25,
+                            "line": 10
+                          }
+                        },
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 3,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7maccept\u001b[27med\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mexpir\u001b[27med\"\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7maccept\u001b[27med\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mexpir\u001b[27med\"\u001b[39m\n    at /work/demo/tests/checkout/pay.spec.ts:10:25",
+                            "location": {
+                              "file": "/work/demo/tests/checkout/pay.spec.ts",
+                              "column": 25,
+                              "line": 10
+                            },
+                            "snippet": " \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     test(\u001b[32m'rejects an expired card'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 10 |\u001b[39m       expect(\u001b[32m'expired'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'accepted'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 11 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 13 |\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/work/demo/tests/checkout/pay.spec.ts",
+                                "column": 25,
+                                "line": 10
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7maccept\u001b[27med\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mexpir\u001b[27med\"\u001b[39m\n\n   8 |\n   9 |     test('rejects an expired card', () => {\n> 10 |       expect('expired').toBe('accepted');\n     |                         ^\n  11 |     });\n  12 |   });\n  13 |\n    at /work/demo/tests/checkout/pay.spec.ts:10:25"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 1,
+                          "startTime": "2026-12-21T07:58:43.295Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/work/demo/test-results/checkout-pay-checkout-card-rejects-an-expired-card-desktop-retry1/error-context.md"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/work/demo/tests/checkout/pay.spec.ts",
+                            "column": 25,
+                            "line": 10
+                          }
+                        },
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 3,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7maccept\u001b[27med\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mexpir\u001b[27med\"\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7maccept\u001b[27med\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mexpir\u001b[27med\"\u001b[39m\n    at /work/demo/tests/checkout/pay.spec.ts:10:25",
+                            "location": {
+                              "file": "/work/demo/tests/checkout/pay.spec.ts",
+                              "column": 25,
+                              "line": 10
+                            },
+                            "snippet": " \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     test(\u001b[32m'rejects an expired card'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 10 |\u001b[39m       expect(\u001b[32m'expired'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'accepted'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 11 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 13 |\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/work/demo/tests/checkout/pay.spec.ts",
+                                "column": 25,
+                                "line": 10
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7maccept\u001b[27med\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mexpir\u001b[27med\"\u001b[39m\n\n   8 |\n   9 |     test('rejects an expired card', () => {\n> 10 |       expect('expired').toBe('accepted');\n     |                         ^\n  11 |     });\n  12 |   });\n  13 |\n    at /work/demo/tests/checkout/pay.spec.ts:10:25"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 2,
+                          "startTime": "2026-12-21T07:58:43.456Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/work/demo/test-results/checkout-pay-checkout-card-rejects-an-expired-card-desktop-retry2/error-context.md"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/work/demo/tests/checkout/pay.spec.ts",
+                            "column": 25,
+                            "line": 10
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    },
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "mobile",
+                      "projectName": "mobile",
+                      "results": [
+                        {
+                          "workerIndex": 8,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 1,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7maccept\u001b[27med\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mexpir\u001b[27med\"\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7maccept\u001b[27med\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mexpir\u001b[27med\"\u001b[39m\n    at /work/demo/tests/checkout/pay.spec.ts:10:25",
+                            "location": {
+                              "file": "/work/demo/tests/checkout/pay.spec.ts",
+                              "column": 25,
+                              "line": 10
+                            },
+                            "snippet": " \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     test(\u001b[32m'rejects an expired card'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 10 |\u001b[39m       expect(\u001b[32m'expired'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'accepted'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 11 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 13 |\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/work/demo/tests/checkout/pay.spec.ts",
+                                "column": 25,
+                                "line": 10
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7maccept\u001b[27med\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mexpir\u001b[27med\"\u001b[39m\n\n   8 |\n   9 |     test('rejects an expired card', () => {\n> 10 |       expect('expired').toBe('accepted');\n     |                         ^\n  11 |     });\n  12 |   });\n  13 |\n    at /work/demo/tests/checkout/pay.spec.ts:10:25"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-21T07:58:45.122Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/work/demo/test-results/checkout-pay-checkout-card-rejects-an-expired-card-mobile/error-context.md"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/work/demo/tests/checkout/pay.spec.ts",
+                            "column": 25,
+                            "line": 10
+                          }
+                        },
+                        {
+                          "workerIndex": 9,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 2,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7maccept\u001b[27med\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mexpir\u001b[27med\"\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7maccept\u001b[27med\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mexpir\u001b[27med\"\u001b[39m\n    at /work/demo/tests/checkout/pay.spec.ts:10:25",
+                            "location": {
+                              "file": "/work/demo/tests/checkout/pay.spec.ts",
+                              "column": 25,
+                              "line": 10
+                            },
+                            "snippet": " \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     test(\u001b[32m'rejects an expired card'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 10 |\u001b[39m       expect(\u001b[32m'expired'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'accepted'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 11 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 13 |\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/work/demo/tests/checkout/pay.spec.ts",
+                                "column": 25,
+                                "line": 10
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7maccept\u001b[27med\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mexpir\u001b[27med\"\u001b[39m\n\n   8 |\n   9 |     test('rejects an expired card', () => {\n> 10 |       expect('expired').toBe('accepted');\n     |                         ^\n  11 |     });\n  12 |   });\n  13 |\n    at /work/demo/tests/checkout/pay.spec.ts:10:25"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 1,
+                          "startTime": "2026-12-21T07:58:45.274Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/work/demo/test-results/checkout-pay-checkout-card-rejects-an-expired-card-mobile-retry1/error-context.md"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/work/demo/tests/checkout/pay.spec.ts",
+                            "column": 25,
+                            "line": 10
+                          }
+                        },
+                        {
+                          "workerIndex": 10,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 7,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7maccept\u001b[27med\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mexpir\u001b[27med\"\u001b[39m",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7maccept\u001b[27med\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mexpir\u001b[27med\"\u001b[39m\n    at /work/demo/tests/checkout/pay.spec.ts:10:25",
+                            "location": {
+                              "file": "/work/demo/tests/checkout/pay.spec.ts",
+                              "column": 25,
+                              "line": 10
+                            },
+                            "snippet": " \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     test(\u001b[32m'rejects an expired card'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 10 |\u001b[39m       expect(\u001b[32m'expired'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'accepted'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 11 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 13 |\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/work/demo/tests/checkout/pay.spec.ts",
+                                "column": 25,
+                                "line": 10
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7maccept\u001b[27med\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mexpir\u001b[27med\"\u001b[39m\n\n   8 |\n   9 |     test('rejects an expired card', () => {\n> 10 |       expect('expired').toBe('accepted');\n     |                         ^\n  11 |     });\n  12 |   });\n  13 |\n    at /work/demo/tests/checkout/pay.spec.ts:10:25"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 2,
+                          "startTime": "2026-12-21T07:58:45.435Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/work/demo/test-results/checkout-pay-checkout-card-rejects-an-expired-card-mobile-retry2/error-context.md"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/work/demo/tests/checkout/pay.spec.ts",
+                            "column": 25,
+                            "line": 10
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "0597ad5e9ee2ac18a43b-a9d1fcc36d346d85cfa1",
+                  "file": "checkout/pay.spec.ts",
+                  "line": 9,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "search.spec.ts",
+      "file": "search.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "finds a product",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T07:58:44.945Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 15,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T07:58:46.959Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a088064de9fe351eef5f-0013a2614f9179d03905",
+          "file": "search.spec.ts",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "filters by price",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "not built yet",
+                  "location": {
+                    "file": "/work/demo/tests/search.spec.ts",
+                    "line": 8,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T07:58:44.957Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "not built yet",
+                      "location": {
+                        "file": "/work/demo/tests/search.spec.ts",
+                        "line": 8,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "not built yet",
+                  "location": {
+                    "file": "/work/demo/tests/search.spec.ts",
+                    "line": 8,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 15,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T07:58:46.969Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "not built yet",
+                      "location": {
+                        "file": "/work/demo/tests/search.spec.ts",
+                        "line": 8,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "a088064de9fe351eef5f-d7bc18e37b1ed1ab1473",
+          "file": "search.spec.ts",
+          "line": 7,
+          "column": 1
+        },
+        {
+          "title": "sorts by rating",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fixme",
+                  "location": {
+                    "file": "/work/demo/tests/search.spec.ts",
+                    "line": 11,
+                    "column": 6
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T07:58:44.960Z",
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "/work/demo/tests/search.spec.ts",
+                        "line": 11,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fixme",
+                  "location": {
+                    "file": "/work/demo/tests/search.spec.ts",
+                    "line": 11,
+                    "column": 6
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 15,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T07:58:46.970Z",
+                  "annotations": [
+                    {
+                      "type": "fixme",
+                      "location": {
+                        "file": "/work/demo/tests/search.spec.ts",
+                        "line": 11,
+                        "column": 6
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "a088064de9fe351eef5f-a8fa5938a25c18adf27f",
+          "file": "search.spec.ts",
+          "line": 11,
+          "column": 6
+        },
+        {
+          "title": "rejects an empty query",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "known bug DEMO-2",
+                  "location": {
+                    "file": "/work/demo/tests/search.spec.ts",
+                    "line": 14,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 0,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n    at /work/demo/tests/search.spec.ts:15:18",
+                    "location": {
+                      "file": "/work/demo/tests/search.spec.ts",
+                      "column": 18,
+                      "line": 15
+                    },
+                    "snippet": " \u001b[90m 13 |\u001b[39m test(\u001b[32m'rejects an empty query'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 14 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'known bug DEMO-2'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m   expect(\u001b[32m''\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBe(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/work/demo/tests/search.spec.ts",
+                        "column": 18,
+                        "line": 15
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n\n  13 | test('rejects an empty query', () => {\n  14 |   test.fail(true, 'known bug DEMO-2');\n> 15 |   expect('').not.toBe('');\n     |                  ^\n  16 | });\n  17 |\n    at /work/demo/tests/search.spec.ts:15:18"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T07:58:44.960Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "known bug DEMO-2",
+                      "location": {
+                        "file": "/work/demo/tests/search.spec.ts",
+                        "line": 14,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/work/demo/test-results/search-rejects-an-empty-query-desktop/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/work/demo/tests/search.spec.ts",
+                    "column": 18,
+                    "line": 15
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "known bug DEMO-2",
+                  "location": {
+                    "file": "/work/demo/tests/search.spec.ts",
+                    "line": 14,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 15,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 0,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n    at /work/demo/tests/search.spec.ts:15:18",
+                    "location": {
+                      "file": "/work/demo/tests/search.spec.ts",
+                      "column": 18,
+                      "line": 15
+                    },
+                    "snippet": " \u001b[90m 13 |\u001b[39m test(\u001b[32m'rejects an empty query'\u001b[39m\u001b[33m,\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 14 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'known bug DEMO-2'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m   expect(\u001b[32m''\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBe(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/work/demo/tests/search.spec.ts",
+                        "column": 18,
+                        "line": 15
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"\"\u001b[39m\n\n  13 | test('rejects an empty query', () => {\n  14 |   test.fail(true, 'known bug DEMO-2');\n> 15 |   expect('').not.toBe('');\n     |                  ^\n  16 | });\n  17 |\n    at /work/demo/tests/search.spec.ts:15:18"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T07:58:46.970Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "known bug DEMO-2",
+                      "location": {
+                        "file": "/work/demo/tests/search.spec.ts",
+                        "line": 14,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/work/demo/test-results/search-rejects-an-empty-query-mobile/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/work/demo/tests/search.spec.ts",
+                    "column": 18,
+                    "line": 15
+                  }
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a088064de9fe351eef5f-3771c78de638eda4c7c0",
+          "file": "search.spec.ts",
+          "line": 13,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-21T07:58:42.957Z",
+    "duration": 4020.091,
+    "expected": 6,
+    "skipped": 4,
+    "unexpected": 4,
+    "flaky": 2
+  }
+}

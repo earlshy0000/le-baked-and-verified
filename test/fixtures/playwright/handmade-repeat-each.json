@@ -1,0 +1,32 @@
+{
+  "config": { "rootDir": "/work/demo/tests" },
+  "suites": [
+    {
+      "title": "search.spec.ts",
+      "file": "search.spec.ts",
+      "specs": [
+        {
+          "title": "finds a product",
+          "file": "search.spec.ts",
+          "tags": [],
+          "tests": [
+            {
+              "projectName": "desktop",
+              "expectedStatus": "passed",
+              "annotations": [],
+              "status": "expected",
+              "results": [{ "retry": 0, "status": "passed", "duration": 1 }]
+            },
+            {
+              "projectName": "desktop",
+              "expectedStatus": "passed",
+              "annotations": [],
+              "status": "expected",
+              "results": [{ "retry": 0, "status": "passed", "duration": 1 }]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

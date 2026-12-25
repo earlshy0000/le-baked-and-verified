@@ -1,0 +1,111 @@
+{
+  "uuid": "33e22283-6254-411e-afda-5b94254e5a11",
+  "name": "applies a voucher on retry",
+  "historyId": "d4a450a9c40d46901635d17df2059ac6:5c9eed3ea35d572e9ad5a1e728bc9678",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1797841451754,
+      "uuid": "27375741-c574-456a-86f3-0b3a09f6c47c",
+      "stop": 1797841451756
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1797841451757,
+      "name": "Expect \"toBeGreaterThan\"",
+      "uuid": "b71128e8-9842-437e-84f0-f5feabd6aa0a",
+      "stop": 1797841451757
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1797841451757,
+      "uuid": "bdd8ab04-60db-438a-bb38-dea4effafe37",
+      "stop": 1797841451758
+    }
+  ],
+  "attachments": [],
+  "parameters": [
+    {
+      "name": "Project",
+      "value": "desktop"
+    },
+    {
+      "name": "Retry",
+      "value": "1",
+      "excluded": true
+    }
+  ],
+  "labels": [
+    {
+      "name": "language",
+      "value": "javascript"
+    },
+    {
+      "name": "framework",
+      "value": "playwright"
+    },
+    {
+      "name": "package",
+      "value": "demo.checkout.pay.spec.ts"
+    },
+    {
+      "name": "_fallbackTestCaseId",
+      "value": "19378b02c9f967372dbb1a75c72b8976"
+    },
+    {
+      "name": "titlePath",
+      "value": " > desktop > checkout/pay.spec.ts > checkout"
+    },
+    {
+      "name": "host",
+      "value": "demo-host"
+    },
+    {
+      "name": "thread",
+      "value": "demo-thread"
+    },
+    {
+      "name": "parentSuite",
+      "value": "desktop"
+    },
+    {
+      "name": "suite",
+      "value": "checkout/pay.spec.ts"
+    },
+    {
+      "name": "subSuite",
+      "value": "checkout"
+    }
+  ],
+  "links": [],
+  "start": 1797841451746,
+  "testCaseId": "d4a450a9c40d46901635d17df2059ac6",
+  "fullName": "checkout/pay.spec.ts › checkout › applies a voucher on retry",
+  "titlePath": [
+    "demo",
+    "checkout",
+    "pay.spec.ts",
+    "checkout"
+  ],
+  "stop": 1797841451747
+}

@@ -1,0 +1,7 @@
+{
+  "//": "Outside the repo on purpose: an extends that leaves the repo is still read.",
+  "compilerOptions": {
+    "baseUrl": "../repo",
+    "paths": { "@/pages/*": ["tests/pages/*"] }
+  }
+}

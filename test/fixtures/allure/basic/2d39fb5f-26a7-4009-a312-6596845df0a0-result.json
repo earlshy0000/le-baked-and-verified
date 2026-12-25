@@ -1,0 +1,63 @@
+{
+  "uuid": "2d39fb5f-26a7-4009-a312-6596845df0a0",
+  "name": "sorts by rating",
+  "historyId": "29d0af78f99468d247180a4cbf006bd0:5c9eed3ea35d572e9ad5a1e728bc9678",
+  "status": "skipped",
+  "statusDetails": {},
+  "stage": "finished",
+  "steps": [],
+  "attachments": [],
+  "parameters": [
+    {
+      "name": "Project",
+      "value": "desktop"
+    }
+  ],
+  "labels": [
+    {
+      "name": "language",
+      "value": "javascript"
+    },
+    {
+      "name": "framework",
+      "value": "playwright"
+    },
+    {
+      "name": "package",
+      "value": "demo.search.spec.ts"
+    },
+    {
+      "name": "_fallbackTestCaseId",
+      "value": "aa9737c933d57a68f42bbedd233d7641"
+    },
+    {
+      "name": "titlePath",
+      "value": " > desktop > search.spec.ts"
+    },
+    {
+      "name": "host",
+      "value": "demo-host"
+    },
+    {
+      "name": "thread",
+      "value": "demo-thread"
+    },
+    {
+      "name": "parentSuite",
+      "value": "desktop"
+    },
+    {
+      "name": "suite",
+      "value": "search.spec.ts"
+    }
+  ],
+  "links": [],
+  "start": 1797841452995,
+  "testCaseId": "29d0af78f99468d247180a4cbf006bd0",
+  "fullName": "search.spec.ts › sorts by rating",
+  "titlePath": [
+    "demo",
+    "search.spec.ts"
+  ],
+  "stop": 1797841452995
+}

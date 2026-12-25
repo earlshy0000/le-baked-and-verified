@@ -1,0 +1,116 @@
+{
+  "uuid": "17fe48fa-4cbd-4650-a53e-1c0cba2ab6ec",
+  "name": "pays with a valid card",
+  "historyId": "09140c4aeab06b3bf79b6933d4d04dd8:5c9eed3ea35d572e9ad5a1e728bc9678",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1797841451044,
+      "uuid": "d3b626e0-f26b-40ac-815d-6f8e12229419",
+      "stop": 1797841451046
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1797841451047,
+      "name": "Expect \"toBe\"",
+      "uuid": "cba72097-6f8e-46aa-bc11-79be597268fb",
+      "stop": 1797841451047
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1797841451047,
+      "uuid": "b1c4f46b-99be-4c9d-b10c-76fbc88de904",
+      "stop": 1797841451048
+    }
+  ],
+  "attachments": [],
+  "parameters": [
+    {
+      "name": "Project",
+      "value": "desktop"
+    }
+  ],
+  "labels": [
+    {
+      "name": "language",
+      "value": "javascript"
+    },
+    {
+      "name": "framework",
+      "value": "playwright"
+    },
+    {
+      "name": "package",
+      "value": "demo.checkout.pay.spec.ts"
+    },
+    {
+      "name": "_fallbackTestCaseId",
+      "value": "afa17222c89cd21c8770cdf04ae719d8"
+    },
+    {
+      "name": "titlePath",
+      "value": " > desktop > checkout/pay.spec.ts > checkout > card"
+    },
+    {
+      "name": "tag",
+      "value": "smoke"
+    },
+    {
+      "name": "host",
+      "value": "demo-host"
+    },
+    {
+      "name": "thread",
+      "value": "demo-thread"
+    },
+    {
+      "name": "parentSuite",
+      "value": "desktop"
+    },
+    {
+      "name": "suite",
+      "value": "checkout/pay.spec.ts"
+    },
+    {
+      "name": "subSuite",
+      "value": "checkout > card"
+    }
+  ],
+  "links": [
+    {
+      "type": "issue",
+      "url": "DEMO-1"
+    }
+  ],
+  "start": 1797841451035,
+  "testCaseId": "09140c4aeab06b3bf79b6933d4d04dd8",
+  "fullName": "checkout/pay.spec.ts › checkout › card › pays with a valid card",
+  "titlePath": [
+    "demo",
+    "checkout",
+    "pay.spec.ts",
+    "checkout",
+    "card"
+  ],
+  "stop": 1797841451037
+}

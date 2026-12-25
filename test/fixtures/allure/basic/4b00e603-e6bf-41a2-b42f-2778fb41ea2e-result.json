@@ -1,0 +1,90 @@
+{
+  "uuid": "4b00e603-e6bf-41a2-b42f-2778fb41ea2e",
+  "name": "filters by price",
+  "historyId": "d9b5567366a4190455fa4e4d1868feb3:822d1ac4b18ce7841260659a5b9630fb",
+  "status": "skipped",
+  "statusDetails": {
+    "message": "not built yet"
+  },
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1797841455121,
+      "uuid": "148cf5f1-8d1c-48db-8771-f2377964f078",
+      "stop": 1797841455121
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1797841455121,
+      "uuid": "3e261131-f86a-4f53-ac77-c193434013d7",
+      "stop": 1797841455122
+    }
+  ],
+  "attachments": [],
+  "parameters": [
+    {
+      "name": "Project",
+      "value": "mobile"
+    }
+  ],
+  "labels": [
+    {
+      "name": "language",
+      "value": "javascript"
+    },
+    {
+      "name": "framework",
+      "value": "playwright"
+    },
+    {
+      "name": "package",
+      "value": "demo.search.spec.ts"
+    },
+    {
+      "name": "_fallbackTestCaseId",
+      "value": "efb660e21df0445a45441660a63e01c7"
+    },
+    {
+      "name": "titlePath",
+      "value": " > mobile > search.spec.ts"
+    },
+    {
+      "name": "host",
+      "value": "demo-host"
+    },
+    {
+      "name": "thread",
+      "value": "demo-thread"
+    },
+    {
+      "name": "parentSuite",
+      "value": "mobile"
+    },
+    {
+      "name": "suite",
+      "value": "search.spec.ts"
+    }
+  ],
+  "links": [],
+  "start": 1797841455119,
+  "testCaseId": "d9b5567366a4190455fa4e4d1868feb3",
+  "fullName": "search.spec.ts › filters by price",
+  "titlePath": [
+    "demo",
+    "search.spec.ts"
+  ],
+  "stop": 1797841455119
+}

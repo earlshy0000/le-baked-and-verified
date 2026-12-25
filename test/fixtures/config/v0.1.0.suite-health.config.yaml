@@ -1,0 +1,56 @@
+project:
+  name: acme-shop
+  repoPath: ../acme-shop            # app/test repo to analyze
+  testDir: tests                     # Playwright tests root
+  pageObjectDir: tests/pages
+  # redactDomains: [acme-shop.example]   # replaced with <client-domain> before any LLM call
+
+db: ./.suite-health/acme-shop.sqlite
+
+risk:
+  impactWeights:                     # must sum to 1.0
+    revenue: 0.30
+    usersAffected: 0.25
+    dataIntegrity: 0.20
+    regulatory: 0.15
+    reputation: 0.10
+  likelihoodWeights:                 # must sum to 1.0
+    churn: 0.35
+    defectHistory: 0.30
+    complexity: 0.20
+    coverageGap: 0.15
+  churnWindowDays: 90
+  tierThresholds: { p0: 16, p1: 10, p2: 5 }   # score >= threshold
+  floorP1IfImpact: 5                 # revenue/dataIntegrity/regulatory == 5 → at least P1
+
+features:
+  file: ./features.yaml
+
+flaky:
+  windowDays: 30
+  minRuns: 5
+  investigateRate: 0.02
+  quarantineRate: 0.10
+
+select:
+  alwaysInclude: [P0]
+  mappings:                          # source globs → feature ids in features.yaml
+    - glob: "src/checkout/**"
+      features: [checkout]
+    - glob: "src/account/**"
+      features: [profile-edit]
+  fallbackOnUnknown: P1              # unmapped change → run P0 + P1
+
+llm:
+  enabled: true
+  provider: ollama
+  host: http://127.0.0.1:11434
+  model: qwen2.5-coder:7b
+  fallbackModel: llama3.2:3b
+  temperature: 0
+  numCtx: 8192
+  timeoutMs: 60000
+  keepAlive: 10m
+  maxConcurrency: 1
+  cache: true
+  redact: true

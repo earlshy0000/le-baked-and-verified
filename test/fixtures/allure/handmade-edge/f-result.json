@@ -1,0 +1,40 @@
+{
+  "uuid": "f",
+  "name": "historyId differs",
+  "historyId": "hY",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "parameters": [
+    {
+      "name": "Project",
+      "value": "desktop"
+    },
+    {
+      "name": "Retry",
+      "value": "1",
+      "excluded": true
+    }
+  ],
+  "labels": [
+    {
+      "name": "titlePath",
+      "value": " > desktop > search.spec.ts"
+    },
+    {
+      "name": "parentSuite",
+      "value": "desktop"
+    },
+    {
+      "name": "suite",
+      "value": "search.spec.ts"
+    }
+  ],
+  "start": 1767225603000,
+  "fullName": "search.spec.ts › historyId differs",
+  "stop": 1767225603005,
+  "titlePath": [
+    "demo",
+    "search.spec.ts"
+  ]
+}

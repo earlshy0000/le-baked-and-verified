@@ -1,0 +1,128 @@
+{
+  "uuid": "a1806b2a-0ce6-44b8-890c-aba02b18f4f2",
+  "name": "applies a voucher on retry",
+  "historyId": "d4a450a9c40d46901635d17df2059ac6:5c9eed3ea35d572e9ad5a1e728bc9678",
+  "status": "failed",
+  "statusDetails": {
+    "message": "Error: expect(received).toBeGreaterThan(expected)\n\nExpected: > 0\nReceived:   0",
+    "trace": "  13 |\n  14 |   test('applies a voucher on retry', ({}, testInfo) => {\n> 15 |     expect(testInfo.retry).toBeGreaterThan(0);\n     |                            ^\n  16 |   });\n  17 |\n  18 |   test('confirms within the timeout', async () => {\n\nError: expect(received).toBeGreaterThan(expected)\n\nExpected: > 0\nReceived:   0\n    at /work/demo/tests/checkout/pay.spec.ts:15:28"
+  },
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1797841451581,
+      "uuid": "6dcff007-b6d0-4c67-baff-94516f79e389",
+      "stop": 1797841451582
+    },
+    {
+      "status": "failed",
+      "statusDetails": {
+        "message": "Error: expect(received).toBeGreaterThan(expected)\n\nExpected: > 0\nReceived:   0",
+        "trace": "  13 |\n  14 |   test('applies a voucher on retry', ({}, testInfo) => {\n> 15 |     expect(testInfo.retry).toBeGreaterThan(0);\n     |                            ^\n  16 |   });\n  17 |\n  18 |   test('confirms within the timeout', async () => {\n\nError: expect(received).toBeGreaterThan(expected)\n\nExpected: > 0\nReceived:   0\n    at /work/demo/tests/checkout/pay.spec.ts:15:28"
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1797841451583,
+      "name": "Expect \"toBeGreaterThan\"",
+      "uuid": "3fa79979-e33a-486f-8c66-3dbb071f6688",
+      "stop": 1797841451584
+    },
+    {
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [
+        {
+          "name": "error-context",
+          "source": "90885da3-234a-4a9a-9cce-dc4528e17836-attachment.md",
+          "type": "text/markdown"
+        }
+      ],
+      "parameters": [],
+      "start": 1797841451588,
+      "name": "error-context",
+      "stop": 1797841451588
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1797841451584,
+      "uuid": "fea92b43-4009-4725-b3ab-6d9c92663df8",
+      "stop": 1797841451588
+    }
+  ],
+  "attachments": [],
+  "parameters": [
+    {
+      "name": "Project",
+      "value": "desktop"
+    }
+  ],
+  "labels": [
+    {
+      "name": "language",
+      "value": "javascript"
+    },
+    {
+      "name": "framework",
+      "value": "playwright"
+    },
+    {
+      "name": "package",
+      "value": "demo.checkout.pay.spec.ts"
+    },
+    {
+      "name": "_fallbackTestCaseId",
+      "value": "19378b02c9f967372dbb1a75c72b8976"
+    },
+    {
+      "name": "titlePath",
+      "value": " > desktop > checkout/pay.spec.ts > checkout"
+    },
+    {
+      "name": "host",
+      "value": "demo-host"
+    },
+    {
+      "name": "thread",
+      "value": "demo-thread"
+    },
+    {
+      "name": "parentSuite",
+      "value": "desktop"
+    },
+    {
+      "name": "suite",
+      "value": "checkout/pay.spec.ts"
+    },
+    {
+      "name": "subSuite",
+      "value": "checkout"
+    }
+  ],
+  "links": [],
+  "start": 1797841451573,
+  "testCaseId": "d4a450a9c40d46901635d17df2059ac6",
+  "fullName": "checkout/pay.spec.ts › checkout › applies a voucher on retry",
+  "titlePath": [
+    "demo",
+    "checkout",
+    "pay.spec.ts",
+    "checkout"
+  ],
+  "stop": 1797841451575
+}

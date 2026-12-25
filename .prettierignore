@@ -1,0 +1,9 @@
+dist/
+coverage/
+pnpm-lock.yaml
+docs/
+business/
+README.md
+AGENTS.md
+test/fixtures/
+examples/playwright-fixture-project/

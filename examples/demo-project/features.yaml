@@ -1,0 +1,34 @@
+# Synthetic features for the demo. Each one shows a different coverage case.
+features:
+  - id: checkout
+    name: Checkout & payment
+    paths: # per-path tests: /checkout covered, /cart not → coverageGap 3
+      - /cart
+      - path: /checkout
+        tests: ['tests/checkout/payment.spec.ts']
+    impact: { revenue: 5, usersAffected: 5, dataIntegrity: 4, regulatory: 3, reputation: 5 }
+    complexity: 4
+    defectsLast90d: 3
+    tags: ['@checkout']
+  - id: login
+    name: Login & session
+    paths: [/login, /logout]
+    impact: { revenue: 3, usersAffected: 5, dataIntegrity: 4, regulatory: 4, reputation: 4 }
+    complexity: 3
+    defectsLast90d: 1
+    tests: ['tests/auth/**/*.spec.ts'] # feature-level tests cover every path → coverageGap 1
+    tags: ['@auth']
+  - id: search
+    name: Product search
+    paths: [/search]
+    impact: { revenue: 2, usersAffected: 4, dataIntegrity: 1, regulatory: 1, reputation: 3 }
+    complexity: 2
+    defectsLast90d: 0
+    tests: ['tests/search/**/*.spec.ts'] # declared but no such files → coverageGap 5
+  - id: admin
+    name: Admin user management
+    paths: [/admin/users]
+    impact: { revenue: 1, usersAffected: 1, dataIntegrity: 5, regulatory: 3, reputation: 1 }
+    complexity: 3
+    defectsLast90d: 2
+    tests: ['tests/admin/*.spec.ts']

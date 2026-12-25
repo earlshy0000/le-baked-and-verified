@@ -1,0 +1,40 @@
+{
+  "uuid": "arrow-title",
+  "name": "home › cart",
+  "historyId": "h-arrow-title",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "parameters": [
+    {
+      "name": "Project",
+      "value": "desktop"
+    }
+  ],
+  "labels": [
+    {
+      "name": "titlePath",
+      "value": " > desktop > odd.spec.ts > menu"
+    },
+    {
+      "name": "parentSuite",
+      "value": "desktop"
+    },
+    {
+      "name": "suite",
+      "value": "odd.spec.ts"
+    },
+    {
+      "name": "subSuite",
+      "value": "menu"
+    }
+  ],
+  "start": 1767225600000,
+  "stop": 1767225600001,
+  "fullName": "odd.spec.ts › menu › home › cart",
+  "titlePath": [
+    "demo",
+    "odd.spec.ts",
+    "menu"
+  ]
+}

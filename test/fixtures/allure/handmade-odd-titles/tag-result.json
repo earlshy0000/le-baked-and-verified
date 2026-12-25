@@ -1,0 +1,39 @@
+{
+  "uuid": "tag",
+  "name": "",
+  "historyId": "h-tag",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "parameters": [
+    {
+      "name": "Project",
+      "value": "desktop"
+    }
+  ],
+  "labels": [
+    {
+      "name": "titlePath",
+      "value": " > desktop > odd.spec.ts"
+    },
+    {
+      "name": "parentSuite",
+      "value": "desktop"
+    },
+    {
+      "name": "suite",
+      "value": "odd.spec.ts"
+    },
+    {
+      "name": "tag",
+      "value": "smoke"
+    }
+  ],
+  "start": 1767225600000,
+  "stop": 1767225600001,
+  "fullName": "odd.spec.ts › @smoke",
+  "titlePath": [
+    "demo",
+    "odd.spec.ts"
+  ]
+}

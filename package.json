@@ -1,0 +1,71 @@
+{
+  "name": "bake-verify",
+  "version": "0.1.0",
+  "description": "Baked & Verified: where flaky tests get sorted and quality gets baked in. Risk tiers, flakiness, test selection, reports and a local dashboard for Playwright suites.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/earlshy0000/le-baked-and-verified#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/earlshy0000/le-baked-and-verified.git"
+  },
+  "bugs": {
+    "url": "https://github.com/earlshy0000/le-baked-and-verified/issues"
+  },
+  "author": "Earl",
+  "bin": {
+    "bake-verify": "dist/cli/index.js"
+  },
+  "files": [
+    "dist",
+    "migrations"
+  ],
+  "engines": {
+    "node": ">=24.15"
+  },
+  "scripts": {
+    "dev": "tsx src/cli/index.ts",
+    "demo": "tsx scripts/demo-repo.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run --coverage",
+    "test:watch": "vitest",
+    "test:it": "vitest run --config vitest.it.config.ts",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "eval": "tsx test/evals/run.ts"
+  },
+  "dependencies": {
+    "commander": "^15.1.0",
+    "typescript": "~6.0.3",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "peerDependencies": {
+    "playwright-core": ">=1.66.0"
+  },
+  "peerDependenciesMeta": {
+    "playwright-core": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.19.5",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^5.1.2"
+  },
+  "packageManager": "pnpm@10.28.0",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}

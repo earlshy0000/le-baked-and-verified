@@ -1,0 +1,4 @@
+{
+  "extends": "../shared/tsconfig.paths.json",
+  "compilerOptions": { "module": "esnext", "moduleResolution": "bundler", "strict": true }
+}

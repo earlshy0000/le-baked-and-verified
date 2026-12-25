@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.bake-verify/
+.suite-health/
+*.sqlite
+clients/
+business/
+.env
+reports/

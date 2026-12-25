@@ -1,0 +1,115 @@
+{
+  "config": {
+    "rootDir": "/work/demo/tests"
+  },
+  "suites": [
+    {
+      "title": "odd.spec.ts",
+      "file": "odd.spec.ts",
+      "specs": [
+        {
+          "title": "@smoke",
+          "file": "odd.spec.ts",
+          "tags": [
+            "smoke"
+          ],
+          "tests": [
+            {
+              "projectName": "desktop",
+              "expectedStatus": "passed",
+              "annotations": [],
+              "status": "expected",
+              "results": [
+                {
+                  "retry": 0,
+                  "status": "passed",
+                  "duration": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "suites": [
+        {
+          "title": "a > b",
+          "file": "odd.spec.ts",
+          "specs": [
+            {
+              "title": "gt in the describe",
+              "file": "odd.spec.ts",
+              "tags": [],
+              "tests": [
+                {
+                  "projectName": "desktop",
+                  "expectedStatus": "passed",
+                  "annotations": [],
+                  "status": "expected",
+                  "results": [
+                    {
+                      "retry": 0,
+                      "status": "passed",
+                      "duration": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "x › y",
+          "file": "odd.spec.ts",
+          "specs": [
+            {
+              "title": "z",
+              "file": "odd.spec.ts",
+              "tags": [],
+              "tests": [
+                {
+                  "projectName": "desktop",
+                  "expectedStatus": "passed",
+                  "annotations": [],
+                  "status": "expected",
+                  "results": [
+                    {
+                      "retry": 0,
+                      "status": "passed",
+                      "duration": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "menu",
+          "file": "odd.spec.ts",
+          "specs": [
+            {
+              "title": "home › cart",
+              "file": "odd.spec.ts",
+              "tags": [],
+              "tests": [
+                {
+                  "projectName": "desktop",
+                  "expectedStatus": "passed",
+                  "annotations": [],
+                  "status": "expected",
+                  "results": [
+                    {
+                      "retry": 0,
+                      "status": "passed",
+                      "duration": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

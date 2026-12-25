@@ -1,0 +1,56 @@
+{
+  "config": { "rootDir": "/work/demo/tests" },
+  "suites": [
+    {
+      "title": "checkout/cart.spec.ts",
+      "file": "checkout/cart.spec.ts",
+      "specs": [
+        {
+          "title": "fails, then the run is interrupted",
+          "file": "checkout/cart.spec.ts",
+          "tags": [],
+          "tests": [
+            {
+              "projectName": "desktop",
+              "expectedStatus": "passed",
+              "annotations": [],
+              "status": "unexpected",
+              "results": [
+                { "retry": 0, "status": "failed", "duration": 12, "error": { "message": "Error: boom", "stack": "Error: boom\n    at cart.spec.ts:4:5" } },
+                { "retry": 1, "status": "interrupted", "duration": 3 }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "interrupted on its only attempt",
+          "file": "checkout/cart.spec.ts",
+          "tags": [],
+          "tests": [
+            {
+              "projectName": "desktop",
+              "expectedStatus": "passed",
+              "annotations": [],
+              "status": "skipped",
+              "results": [{ "retry": 0, "status": "interrupted", "duration": 5 }]
+            }
+          ]
+        },
+        {
+          "title": "did not run after the interrupt",
+          "file": "checkout/cart.spec.ts",
+          "tags": [],
+          "tests": [
+            {
+              "projectName": "desktop",
+              "expectedStatus": "passed",
+              "annotations": [],
+              "status": "skipped",
+              "results": [{ "retry": 0, "status": "skipped", "duration": 0 }]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
