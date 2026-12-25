@@ -40,6 +40,17 @@ describe('writeTemplates', () => {
     await expect(readFile(join(dir, CONFIG_FILE))).rejects.toThrow(/ENOENT/);
   });
 
+  it('inside a git repo: points repoPath at it and names the project after the folder', async () => {
+    const repo = join(dir, 'My Shop');
+    await mkdir(join(repo, '.git'), { recursive: true });
+    await writeTemplates(repo, { force: false });
+    const text = await readFile(join(repo, CONFIG_FILE), 'utf8');
+    expect(text).toContain('  name: My-Shop\n');
+    expect(text).toMatch(/\n {2}repoPath: \. +# this repository/);
+    expect(text).toContain('db: ./.bake-verify/My-Shop.sqlite');
+    expect(text).not.toContain('../acme-shop');
+  });
+
   it('overwrites with force', async () => {
     await writeFile(join(dir, FEATURES_FILE), 'mine');
     await writeTemplates(dir, { force: true });

@@ -1,0 +1,38 @@
+name: Publish
+
+# Push a tag like v0.9.1 to publish that version to npm with provenance. The tag must match
+# package.json. Needs npm trusted publishing set up for this repo and workflow (no token stored).
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+  id-token: write # npm trusted publishing and provenance
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      BAKE_VERIFY_AI: 'off'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+          registry-url: https://registry.npmjs.org
+      - run: pnpm install --frozen-lockfile
+      - name: Tag matches package.json
+        run: test "v$(node -p "require('./package.json').version")" = "$GITHUB_REF_NAME"
+      - name: Skip a version already on npm (the first release is published by hand)
+        id: seen
+        run: |
+          v="$(node -p "require('./package.json').version")"
+          if npm view "bake-verify@$v" version >/dev/null 2>&1; then echo "skip=true" >> "$GITHUB_OUTPUT"; echo "bake-verify@$v is already on npm"; fi
+      - if: steps.seen.outputs.skip != 'true'
+        run: npm install -g npm@^11.5.1 # trusted publishing needs npm 11.5.1+
+      # prepublishOnly runs lint, typecheck, tests, build and the package check first.
+      - if: steps.seen.outputs.skip != 'true'
+        run: npm publish --provenance --access public
