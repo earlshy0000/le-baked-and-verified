@@ -9,10 +9,22 @@ import {
   loadProject,
   writeTemplates,
 } from '../../src/adapters/config-file.js';
-import { CONFIG_TEMPLATE, FEATURES_TEMPLATE } from '../../src/config/templates.js';
+import {
+  CONFIG_STARTER,
+  CONFIG_TEMPLATE,
+  FEATURES_STARTER,
+  FEATURES_TEMPLATE,
+} from '../../src/config/templates.js';
+import { checkMappings, parseConfig, parseFeatures } from '../../src/config/schema.js';
 import { BakeVerifyError } from '../../src/errors.js';
 
 let dir: string;
+/** The full example files (the starters init writes have no features). */
+const examples = (d: string) =>
+  Promise.all([
+    writeFile(join(d, CONFIG_FILE), CONFIG_TEMPLATE),
+    writeFile(join(d, FEATURES_FILE), FEATURES_TEMPLATE),
+  ]);
 beforeEach(async () => {
   dir = await mkdtemp(join(tmpdir(), 'bake-verify-'));
 });
@@ -24,8 +36,20 @@ describe('writeTemplates', () => {
   it('writes both templates', async () => {
     const written = await writeTemplates(dir, { force: false });
     expect(written).toEqual([join(dir, CONFIG_FILE), join(dir, FEATURES_FILE)]);
-    expect(await readFile(join(dir, CONFIG_FILE), 'utf8')).toBe(CONFIG_TEMPLATE);
-    expect(await readFile(join(dir, FEATURES_FILE), 'utf8')).toBe(FEATURES_TEMPLATE);
+    expect(await readFile(join(dir, CONFIG_FILE), 'utf8')).toBe(CONFIG_STARTER);
+    expect(await readFile(join(dir, FEATURES_FILE), 'utf8')).toBe(FEATURES_STARTER);
+  });
+
+  it('writes files that work as they are: no features, no mappings, examples as comments (Earl, 2026-12-25)', () => {
+    const c = parseConfig(CONFIG_STARTER, 'config');
+    const f = parseFeatures(FEATURES_STARTER, 'features');
+    expect(f.features).toEqual([]);
+    expect(c.select.mappings).toEqual([]);
+    expect(() => {
+      checkMappings(c, f);
+    }).not.toThrow();
+    expect(FEATURES_STARTER).toContain('#   - id: checkout');
+    expect(CONFIG_STARTER).toContain('#   - glob: "src/checkout/**"');
   });
 
   it('refuses if either file exists, and writes nothing', async () => {
@@ -54,13 +78,13 @@ describe('writeTemplates', () => {
   it('overwrites with force', async () => {
     await writeFile(join(dir, FEATURES_FILE), 'mine');
     await writeTemplates(dir, { force: true });
-    expect(await readFile(join(dir, FEATURES_FILE), 'utf8')).toBe(FEATURES_TEMPLATE);
+    expect(await readFile(join(dir, FEATURES_FILE), 'utf8')).toBe(FEATURES_STARTER);
   });
 });
 
 describe('loadProject', () => {
   it('loads the templates, resolving features.file relative to the config', async () => {
-    await writeTemplates(dir, { force: false });
+    await examples(dir);
     const { config, features } = await loadProject(join(dir, CONFIG_FILE));
     expect(config.project.name).toBe('acme-shop');
     expect(features.features.map((f) => f.id)).toEqual(['checkout', 'profile-edit']);
@@ -78,7 +102,7 @@ describe('loadProject', () => {
   });
 
   it('rejects unknown mapping ids on load', async () => {
-    await writeTemplates(dir, { force: false });
+    await examples(dir);
     await writeFile(
       join(dir, CONFIG_FILE),
       CONFIG_TEMPLATE.replace('features: [profile-edit]', 'features: [login]'),
@@ -119,7 +143,7 @@ describe('ensureGitignore', () => {
 
 describe('a config written by v0.1.0 init', () => {
   it('still loads, with one warning that llm.fallbackModel is ignored', async () => {
-    await writeTemplates(dir, { force: false });
+    await examples(dir);
     await writeFile(
       join(dir, CONFIG_FILE),
       await readFile('test/fixtures/config/v0.1.0.suite-health.config.yaml', 'utf8'),
@@ -141,7 +165,7 @@ describe('a config written by v0.1.0 init', () => {
   });
 
   it('prints nothing for the current template', async () => {
-    await writeTemplates(dir, { force: false });
+    await examples(dir);
     vi.resetModules();
     const fresh = await import('../../src/adapters/config-file.js');
     const errors = vi.spyOn(console, 'error').mockImplementation(() => undefined);
@@ -184,7 +208,7 @@ describe('the old suite-health names', () => {
 
   it('loading suite-health.config.yaml works, with one rename warning', async () => {
     const m = await fresh();
-    await m.writeTemplates(dir, { force: false });
+    await examples(dir);
     const old = join(dir, 'suite-health.config.yaml');
     await writeFile(old, CONFIG_TEMPLATE);
     const errors = vi.spyOn(console, 'error').mockImplementation(() => undefined);

@@ -28,6 +28,8 @@ export async function assessProject(
   features: FeatureInventory;
 }> {
   const { config, features } = await loadProject(configPath);
+  // Right after init there are no features: nothing to score, so no git or test-folder checks.
+  if (features.features.length === 0) return { assessments: [], warnings: [], config, features };
   const repoPath = resolve(dirname(configPath), config.project.repoPath);
   const [churn, testFiles] = await Promise.all([
     churnByFeature({
@@ -78,7 +80,11 @@ export function formatTable(headers: string[], rows: string[][]): string {
 }
 
 /** Human table; display rounding only (decisions.md: tiers use the unrounded score). */
+export const NO_FEATURES =
+  'No features yet. To get risk tiers, add your most important features to features.yaml (an example is in its comments).';
+
 export function renderTable(assessments: RiskAssessment[]): string {
+  if (assessments.length === 0) return NO_FEATURES;
   return formatTable(
     ['Feature', 'Impact', 'Likelihood', 'Score', 'Tier', 'Cadence', 'Override'],
     assessments.map((a) => [

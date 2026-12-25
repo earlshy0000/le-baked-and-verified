@@ -17,14 +17,53 @@ AI test *generators* are crowded: Playwright ships its own planner, generator an
 - What should this PR run? → **diff-to-test selection** (`select`)
 - What do I hand the client or my manager? → **audit, flake and monthly reports** as Markdown, HTML or PDF (`report`)
 
-## Install
+## Use it on your project
+
+**1. Install and see your flaky tests and dashboard (nothing to configure):**
 
 ```bash
-npm i -D bake-verify        # Node 24.15+
-npx bake-verify init         # writes bake-verify.config.yaml and features.yaml; map your features, then:
-npx playwright test --reporter=json > results.json
-npx bake-verify ingest results.json && npx bake-verify dashboard
+npm i -D bake-verify                 # Node 24.15+, in your Playwright repo
+npx bake-verify init                 # writes two settings files that work as they are
 ```
+
+Then, after each test run:
+
+```bash
+npx playwright test --reporter=json > results.json
+npx bake-verify ingest results.json  # stores the run in .bake-verify/
+npx bake-verify flaky                # flaky tests, failure types, fix hints
+npx bake-verify dashboard            # writes reports/dashboard.html
+```
+
+Flaky tests get a status after about 5 runs each.
+
+**2. Add risk tiers when you want them (optional):** `features.yaml` starts empty, with an example in its comments. List your most important features there, with how much each matters to the business (rated 1 to 5) and where its tests are:
+
+```yaml
+features:
+  - id: checkout
+    name: Checkout & payment
+    paths: [/cart, /checkout]
+    impact: { revenue: 5, usersAffected: 5, dataIntegrity: 4, regulatory: 3, reputation: 5 }
+    complexity: 4          # 1-5
+    defectsLast90d: 3      # bugs in the last 90 days
+    tests: ["tests/checkout/**/*.spec.ts"]
+```
+
+To measure code churn and select tests per change, map source folders to features in `bake-verify.config.yaml` under `select.mappings` (for example `glob: "src/checkout/**"`, `features: [checkout]`). Then `assess` gives each feature a P0 to P3 tier and a run cadence, `select --base main` lists the tests a change needs, and `report audit` writes the risk audit. Start with your 5 to 10 most important features.
+
+| Works with no features | Needs features in `features.yaml` |
+|---|---|
+| `ingest`, `flaky`, `dashboard`, `report flake`, `report monthly` | `assess`, `select`, `report audit`, P0 escalation, the dashboard's feature list |
+
+**3. Leave a repo untouched (optional):** to analyze a repo without adding files or dependencies to it, install globally and keep the config in another folder:
+
+```bash
+cd ~ && npm i -g bake-verify         # from outside the repo, so its registry settings don't apply
+mkdir -p ~/bake/my-app && cd ~/bake/my-app && bake-verify init
+```
+
+Set `project.repoPath` in `~/bake/my-app/bake-verify.config.yaml` to the repo's path, and run every command from that folder.
 
 ## Quick start
 
@@ -92,7 +131,7 @@ All output above comes from the synthetic demo (`pnpm demo`).
 
 | Command | What it does |
 |---|---|
-| `init` | Writes `bake-verify.config.yaml` and `features.yaml` templates |
+| `init` | Writes `bake-verify.config.yaml` and `features.yaml`; inside a git repo the config points at that repo |
 | `assess` | Scores each feature on impact × likelihood into P0–P3, with cadence and a safety floor |
 | `ingest <reports>` | Stores Playwright JSON or Allure results; re-ingesting is a no-op |
 | `flaky` | Ranks flaky tests by Wilson lower bound, categorizes failures, escalates P0 flakes |

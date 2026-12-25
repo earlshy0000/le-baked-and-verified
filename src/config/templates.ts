@@ -80,3 +80,34 @@ export const FEATURES_TEMPLATE = `features:
     tests: ["tests/account/profile.spec.ts"]
     tags: ["@profile"]
 `;
+
+// What init writes (Earl, 2026-12-25): files that work as they are. No features and no
+// mappings, so ingest, flaky and dashboard run at once; the examples above stay as comments.
+const MAPPINGS_EXAMPLE = `  mappings:                          # source globs → feature ids in features.yaml
+    - glob: "src/checkout/**"
+      features: [checkout]
+    - glob: "src/account/**"
+      features: [profile-edit]
+`;
+
+export const CONFIG_STARTER = CONFIG_TEMPLATE.replace(
+  MAPPINGS_EXAMPLE,
+  `  mappings: []                       # source globs → feature ids in features.yaml, for example:
+${MAPPINGS_EXAMPLE.split('\n')
+  .slice(1)
+  .filter((l) => l !== '')
+  .map((l) => `  #${l.slice(1)}`)
+  .join('\n')}
+`,
+);
+
+export const FEATURES_STARTER = `# Add features here for risk tiers (assess), test selection (select) and the audit report.
+# ingest, flaky and dashboard work without any. Example:
+#
+${FEATURES_TEMPLATE.split('\n')
+  .slice(1)
+  .filter((l) => l !== '')
+  .map((l) => `# ${l}`)
+  .join('\n')}
+features: []
+`;

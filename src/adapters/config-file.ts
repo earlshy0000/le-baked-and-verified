@@ -8,7 +8,7 @@ import {
   type Config,
   type FeatureInventory,
 } from '../config/schema.js';
-import { CONFIG_TEMPLATE, FEATURES_TEMPLATE } from '../config/templates.js';
+import { CONFIG_STARTER, FEATURES_STARTER } from '../config/templates.js';
 import { BakeVerifyError } from '../errors.js';
 
 export const CONFIG_FILE = 'bake-verify.config.yaml';
@@ -100,16 +100,16 @@ export async function writeTemplates(dir: string, opts: { force: boolean }): Pro
   // In a git checkout (the usual case for npx bake-verify init), analyze this repository.
   const name = fileSafe(basename(resolve(dir)));
   const config = existsSync(join(dir, '.git'))
-    ? CONFIG_TEMPLATE.replace('  name: acme-shop\n', `  name: ${name}\n`)
+    ? CONFIG_STARTER.replace('  name: acme-shop\n', `  name: ${name}\n`)
         .replace(
           'repoPath: ../acme-shop            # app/test repo to analyze',
           'repoPath: .                       # this repository',
         )
         .replace('db: ./.bake-verify/acme-shop.sqlite', `db: ./.bake-verify/${name}.sqlite`)
-    : CONFIG_TEMPLATE;
+    : CONFIG_STARTER;
   const files: [string, string][] = [
     [join(dir, CONFIG_FILE), config],
-    [join(dir, FEATURES_FILE), FEATURES_TEMPLATE],
+    [join(dir, FEATURES_FILE), FEATURES_STARTER],
   ];
   if (!opts.force) {
     const existing = [];
