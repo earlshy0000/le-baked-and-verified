@@ -97,8 +97,18 @@ export async function loadProject(
 
 /** Writes both templates into dir. Without force, writes nothing if either file exists. */
 export async function writeTemplates(dir: string, opts: { force: boolean }): Promise<string[]> {
+  // In a git checkout (the usual case for npx bake-verify init), analyze this repository.
+  const name = fileSafe(basename(resolve(dir)));
+  const config = existsSync(join(dir, '.git'))
+    ? CONFIG_TEMPLATE.replace('  name: acme-shop\n', `  name: ${name}\n`)
+        .replace(
+          'repoPath: ../acme-shop            # app/test repo to analyze',
+          'repoPath: .                       # this repository',
+        )
+        .replace('db: ./.bake-verify/acme-shop.sqlite', `db: ./.bake-verify/${name}.sqlite`)
+    : CONFIG_TEMPLATE;
   const files: [string, string][] = [
-    [join(dir, CONFIG_FILE), CONFIG_TEMPLATE],
+    [join(dir, CONFIG_FILE), config],
     [join(dir, FEATURES_FILE), FEATURES_TEMPLATE],
   ];
   if (!opts.force) {

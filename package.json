@@ -1,6 +1,6 @@
 {
   "name": "bake-verify",
-  "version": "0.1.0",
+  "version": "0.9.0",
   "description": "Baked & Verified: where flaky tests get sorted and quality gets baked in. Risk tiers, flakiness, test selection, reports and a local dashboard for Playwright suites.",
   "type": "module",
   "license": "MIT",
@@ -34,7 +34,8 @@
     "typecheck": "tsc --noEmit",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "eval": "tsx test/evals/run.ts"
+    "eval": "tsx test/evals/run.ts",
+    "prepublishOnly": "pnpm lint && pnpm typecheck && pnpm test && pnpm build && tsx scripts/check-pack.ts"
   },
   "dependencies": {
     "commander": "^15.1.0",
@@ -67,5 +68,15 @@
     "onlyBuiltDependencies": [
       "esbuild"
     ]
-  }
+  },
+  "keywords": [
+    "playwright",
+    "qa",
+    "flaky-tests",
+    "test-automation",
+    "risk-based-testing",
+    "dashboard",
+    "ollama",
+    "cli"
+  ]
 }

@@ -6,7 +6,7 @@ The CLI is `bake-verify`.
 
 > A local-first QA toolkit for Playwright suites. It tells you **which tests matter** (risk tiering), **which tests lie** (flakiness), **which tests to run** (change mapping), and turns all of it into **client-ready reports**, with optional local AI through Ollama.
 
-![bake-verify on the synthetic demo: assess, ingest, flaky, select and report](docs/demo.gif)
+![bake-verify on the synthetic demo: assess, ingest, flaky, select and report](https://github.com/earlshy0000/le-baked-and-verified/raw/main/docs/demo.gif)
 
 ## Why this exists
 
@@ -16,6 +16,15 @@ AI test *generators* are crowded: Playwright ships its own planner, generator an
 - Which failures are noise? → **flake detection and ranking** (`ingest`, `flaky`)
 - What should this PR run? → **diff-to-test selection** (`select`)
 - What do I hand the client or my manager? → **audit, flake and monthly reports** as Markdown, HTML or PDF (`report`)
+
+## Install
+
+```bash
+npm i -D bake-verify        # Node 24.15+
+npx bake-verify init         # writes bake-verify.config.yaml and features.yaml; map your features, then:
+npx playwright test --reporter=json > results.json
+npx bake-verify ingest results.json && npx bake-verify dashboard
+```
 
 ## Quick start
 
@@ -75,7 +84,7 @@ Fix hints:
 
 `bake-verify dashboard` writes one offline page. Below: switching the period, opening a feature's tests, the flaky tests with one test's *Why* and *What to do*, a failing run with its error, and a red stretch on main:
 
-![The bake-verify dashboard on the synthetic demo: period switch, a feature's tests, the flaky tests with one opened, a failing run, a red stretch](docs/dashboard.gif)
+![The bake-verify dashboard on the synthetic demo: period switch, a feature's tests, the flaky tests with one opened, a failing run, a red stretch](https://github.com/earlshy0000/le-baked-and-verified/raw/main/docs/dashboard.gif)
 
 All output above comes from the synthetic demo (`pnpm demo`).
 
@@ -125,11 +134,11 @@ The model never changes a number, score or tier. AI text that mentions a number,
 
 ## Documents
 
-1. [Architecture](docs/02-architecture.md): stack, modules, data model, CLI, config
-2. [Business logic](docs/03-business-logic.md): the exact rules for risk scoring, flakiness, change mapping and reports
-3. [Ollama integration](docs/04-ollama-integration.md): provider design, prompts, structured output, fallbacks, evals
-4. [Roadmap](docs/05-roadmap.md) and [decisions](docs/decisions.md)
-5. [AGENTS.md](AGENTS.md): working rules for building this with an AI coding assistant
+1. [Architecture](https://github.com/earlshy0000/le-baked-and-verified/blob/main/docs/02-architecture.md): stack, modules, data model, CLI, config
+2. [Business logic](https://github.com/earlshy0000/le-baked-and-verified/blob/main/docs/03-business-logic.md): the exact rules for risk scoring, flakiness, change mapping and reports
+3. [Ollama integration](https://github.com/earlshy0000/le-baked-and-verified/blob/main/docs/04-ollama-integration.md): provider design, prompts, structured output, fallbacks, evals
+4. [Roadmap](https://github.com/earlshy0000/le-baked-and-verified/blob/main/docs/05-roadmap.md) and [decisions](https://github.com/earlshy0000/le-baked-and-verified/blob/main/docs/decisions.md)
+5. [AGENTS.md](https://github.com/earlshy0000/le-baked-and-verified/blob/main/AGENTS.md): working rules for building this with an AI coding assistant
 
 ## Development
 
@@ -142,4 +151,4 @@ vhs docs/demo.tape                          # re-records docs/demo.gif (needs vh
 
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/earlshy0000/le-baked-and-verified/blob/main/LICENSE)
